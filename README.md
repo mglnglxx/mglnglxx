@@ -1,2 +1,3 @@
-Iterating towards tangible realities. Transforming legacy projects into modern digital experiences. Working with UX/UI, Communication, Service, User-Centered Design and Front-End Development. Thinking about the human-centered approach to design, collaborative work, and seamless digital products. 
-Currently Product Lead and Chief Creative Officer at Elite Training.
+Senior product designer at [Afi](https://www.afi.es/) and founding designer at [Navar](https://navar.ai/). Founder of [Convoca](https://convoca.xyz/), a WhatsApp sales platform that has sent 50,752 messages.
+
+[miguelrodriguez.xyz](https://miguelrodriguez.xyz) · [LinkedIn](https://www.linkedin.com/in/mglnglx/)
